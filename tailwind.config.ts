@@ -60,29 +60,6 @@ export default {
           'footer': '#f4eef5',
         }
       },
-      typography: {
-        DEFAULT: {
-          css: {
-            maxWidth: 'none',
-            color: '#333',
-            h1: {
-              color: '#50255f',
-            },
-            h2: {
-              color: '#50255f',
-            },
-            h3: {
-              color: '#50255f',
-            },
-            a: {
-              color: '#982183',
-              '&:hover': {
-                color: '#d28ecf',
-              },
-            },
-          },
-        },
-      },
       borderRadius: {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
@@ -107,8 +84,5 @@ export default {
       },
     }
   },
-  plugins: [
-    require("tailwindcss-animate"),
-    require('@tailwindcss/typography')
-  ],
+  plugins: [require("tailwindcss-animate")],
 } satisfies Config;
