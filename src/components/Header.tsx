@@ -13,7 +13,7 @@ export default function Header() {
   };
 
   return (
-    <header className="w-full h-20 sticky z-50 top-0 bg-ic-bg-purple">
+    <header className="w-full h-20 sticky z-50 top-0 bg-emerald-800">
       <div className="container mx-auto px-4 h-full">
         <div className="flex justify-start items-center h-full">
           {/* Logo */}

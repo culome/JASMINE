@@ -15,7 +15,10 @@ export default function CampaignSection() {
         {/* Stats and Map */}
         <div className="relative">
           {/* Stats */}
-          <div className="space-y-16 relative z-10 w-full w-1/4">
+          <div
+            className="space-y-16 relative z-10 w-full"
+            style={{ width: '30%' }}
+          >
             {/* 400M+ */}
             <div className="text-right">
               <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-2">

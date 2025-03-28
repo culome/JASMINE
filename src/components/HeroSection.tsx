@@ -4,14 +4,11 @@ import Image from "next/image";
 
 export default function HeroSection() {
   return (
-    <section className="relative bg-emerald-800">
+    <section className="relative bg-emerald-800 ">
       {/* Main Hero Content */}
       <div className="container mx-auto px-4 py-16">
-        <div className="max-w-4xl">
-          <h1
-            className="font-mono font-extrabold text-black text-5xl lg:text-6xl"
-            style={{ lineHeight: '80px' }}
-          >
+        <div className="">
+          <h1 className="font-mono font-extrabold text-black text-5xl lg:text-6xl py-12">
             AI Intelligent Integration, Driving Infinite Growth
           </h1>
         </div>
@@ -20,16 +17,16 @@ export default function HeroSection() {
       {/* Features Section with Background */}
       <div className="relative bg-[url('/background2x.png')] bg-cover bg-center">
         <div className="container mx-auto px-4 py-12">
-          <div className="max-w-4xl text-gray-50">
+          <div className="text-gray-50">
             {/* Subtitle Content */}
-            <div className="font-mono font-semibold space-y-2 mb-12">
-              <h2 className="text-3xl">
+            <div className="font-mono font-semibold space-y-8 mb-20">
+              <h2 className="text-4xl lg:text-5xl ">
                 From traffic acquisition to efficient conversion
               </h2>
-              <h2 className="text-3xl">
+              <h2 className="text-4xl lg:text-5xl ">
                 Jasmine Media provides a one-stop solution,
               </h2>
-              <h2 className="text-3xl">
+              <h2 className="text-4xl lg:text-5xl ">
                 helping you optimize every step of your marketing journey
               </h2>
             </div>
