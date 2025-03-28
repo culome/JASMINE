@@ -1,43 +1,58 @@
 "use client";
 
-import Image from "next/image";
+import WorldMap from './WorldMap';
 
 export default function CampaignSection() {
   return (
-    <section className="py-16 bg-ic-bg-purple">
-      <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="text-3xl md:text-4xl font-bold text-ic-purple mb-6">
-              Deliver global-wide<br />campaign
-            </h2>
+    <main className="min-h-screen bg-white p-4 md:p-8 lg:p-12">
+      <div className="max-w-7xl mx-auto">
+        {/* Heading */}
+        <h1 className="text-5xl font-bold mb-12 text-black">
+          Covering <span className="italic text-7xl">50+</span>{' '}
+          Countries/Regions Worldwide
+        </h1>
 
-            <ul className="space-y-4 text-gray-700">
-              <li className="flex items-start">
-                <span className="text-ic-pink font-bold mr-2">-</span>
-                <p>Reach multiple countries, over 100k influencers and 10m communities.</p>
-              </li>
-              <li className="flex items-start">
-                <span className="text-ic-pink font-bold mr-2">-</span>
-                <p>0 timezone execution and communication.</p>
-              </li>
-              <li className="flex items-start">
-                <span className="text-ic-pink font-bold mr-2">-</span>
-                <p>Campaigns go live at the right moment.</p>
-              </li>
-            </ul>
+        {/* Stats and Map */}
+        <div className="relative">
+          {/* Stats */}
+          <div className="space-y-16 relative z-10 w-full w-1/4">
+            {/* 400M+ */}
+            <div className="text-right">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-2">
+                400M+
+              </h2>
+              <p className="text-xl md:text-2xl">
+                global ad creatives accumulated
+              </p>
+            </div>
+
+            {/* 50+ */}
+            <div className="text-right">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-2">
+                50+
+              </h2>
+              <p className="text-xl md:text-2xl">
+                countries/regions with ad tracking
+              </p>
+            </div>
+
+            {/* 24+ */}
+            <div className="text-right">
+              <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-2">
+                24+
+              </h2>
+              <p className="text-xl md:text-2xl">
+                media platforms providing global ad intelligence
+              </p>
+            </div>
           </div>
 
-          <div className="relative h-[400px]">
-            <Image
-              src="https://ext.same-assets.com/1135032861/1611414890.png"
-              alt="Global Campaign Map"
-              fill
-              className="object-contain"
-            />
+          {/* Map Component */}
+          <div className="absolute top-0 right-0 w-2/3 h-full z-0">
+            <img src="/map.png" alt="" />
           </div>
         </div>
       </div>
-    </section>
+    </main>
   );
 }

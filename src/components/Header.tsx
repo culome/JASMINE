@@ -17,10 +17,10 @@ export default function Header() {
       <div className="container mx-auto px-4 h-full">
         <div className="flex justify-start items-center h-full">
           {/* Logo */}
-          <Link href="/" className="mr-8">
+          <Link href="/" className="mr-8 mt-3">
             <Image
-              src="https://ext.same-assets.com/1135032861/849522504.png"
-              alt="Infinite Creative Logo"
+              src="/logo.png"
+              alt="Jasmine Logo"
               width={140}
               height={40}
               priority
@@ -75,13 +75,10 @@ export default function Header() {
       {/* Mobile navigation menu */}
       <div
         className={`fixed w-full h-full overflow-hidden bg-white grid pt-[120px] left-0 z-10 transition-all duration-300 ${
-          isMobileMenuOpen ? "opacity-100 top-0" : "opacity-0 top-[-100%]"
+          isMobileMenuOpen ? 'opacity-100 top-0' : 'opacity-0 top-[-100%]'
         }`}
       >
-        <button
-          className="absolute right-0 p-5"
-          onClick={toggleMobileMenu}
-        >
+        <button className="absolute right-0 p-5" onClick={toggleMobileMenu}>
           ✕
         </button>
         <ul className="sidebar-nav text-center leading-relaxed text-xl">

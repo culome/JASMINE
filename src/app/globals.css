@@ -1,3 +1,12 @@
+/* Add this font-face declaration near the top with other font imports */
+@font-face {
+  font-family: 'NexaBold';
+  src: url('/fonts/Nexa-ExtraBold.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -95,4 +104,37 @@
   .font-nexa {
     font-family: 'Nexa', system-ui, sans-serif;
   }
+}
+
+
+.bg-emerald-800 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(242 234 246 / var(--tw-bg-opacity));
+}
+
+@media (min-width: 1440px) {
+  .ml-logo-header-text {
+      margin-left: 10%;
+  }
+}
+
+/* 更新现有的 font-mono class */
+.font-mono {
+    font-family: 'NexaBold', 'Nexa', system-ui, sans-serif;
+}
+
+@media (min-width: 1440px) {
+  .text-size-80 {
+      font-size: 55px;
+  }
+}
+
+@media (min-width: 1280px) {
+    .text-size-80 {
+        font-size: 55px;
+    }
+}
+
+.ml-logo-header-text h1 {
+  font-size: 20px;
 }
